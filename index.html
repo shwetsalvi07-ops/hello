@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shwet Salvi | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="intro-active">
+
+    <!-- Intro Preloader Overlay -->
+    <div class="intro-overlay" id="introOverlay" aria-hidden="true">
+        <div class="intro-ambient"></div>
+        <div class="intro-name" id="introName" aria-label="Shwet Salvi"></div>
+        <div class="intro-stage" id="introStage">
+            <div class="intro-ring-shell">
+                <svg class="intro-ring" id="introRing" viewBox="0 0 200 200" width="200" height="200">
+                    <defs>
+                        <linearGradient id="goldRingGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#f7e29c" />
+                            <stop offset="50%" stop-color="#d4af37" />
+                            <stop offset="100%" stop-color="#a67c1e" />
+                        </linearGradient>
+                    </defs>
+                    <circle class="ring-track" cx="100" cy="100" r="90"></circle>
+                    <circle class="ring-progress" id="ringProgress" cx="100" cy="100" r="90"></circle>
+                </svg>
+                <div class="intro-avatar-wrap" id="introAvatarWrap">
+                    <img src="ShwetSalviProfilePicture.png" alt="Shwet Salvi" class="intro-avatar">
+                </div>
+            </div>
+            <div class="intro-counter" id="introCounter">0%</div>
+        </div>
+    </div>
+
+    <!-- Header & Compact Navigation -->
+    <header class="site-header" id="siteHeader">
+        <a href="#greetings" class="logo nav-stagger">
+            Shwet <span class="gold-accent">Salvi</span>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+            <a href="#greetings" class="header-link nav-stagger">Home</a>
+            <a href="#about-me" class="header-link nav-stagger">About</a>
+            <a href="#skills" class="header-link nav-stagger">Skills</a>
+            <a href="#education" class="header-link nav-stagger">Education</a>
+            <a href="#projects" class="header-link nav-stagger">Projects</a>
+            <a href="#contact" class="header-link nav-stagger">Contact</a>
+        </nav>
+
+        <div class="nav-controls">
+            <a href="#greetings" class="nav-avatar-slot" id="navAvatarSlot" aria-label="Back to top">
+                <img src="ShwetSalviProfilePicture.png" alt="Shwet Salvi" class="nav-avatar-img" id="navAvatarImg">
+            </a>
+
+            <button
+                class="menu-btn nav-stagger"
+                id="menuTrigger"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="dropdownMenu"
+                aria-haspopup="true"
+            >
+                <span class="menu-icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+            </button>
+
+            <nav class="dropdown-menu" id="dropdownMenu" aria-label="Compact navigation" hidden>
+                <div class="dropdown-header">Navigation</div>
+                <ul class="dropdown-list">
+                    <li><a href="#greetings" class="dropdown-link"><span>Home</span><i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i></a></li>
+                    <li><a href="#about-me" class="dropdown-link"><span>About Me</span><i class="fas fa-user" aria-hidden="true"></i></a></li>
+                    <li><a href="#skills" class="dropdown-link"><span>Skills</span><i class="fas fa-code" aria-hidden="true"></i></a></li>
+                    <li><a href="#education" class="dropdown-link"><span>Education</span><i class="fas fa-graduation-cap" aria-hidden="true"></i></a></li>
+                    <li><a href="#projects" class="dropdown-link"><span>Projects</span><i class="fas fa-layer-group" aria-hidden="true"></i></a></li>
+                    <li><a href="#contact" class="dropdown-link"><span>Contact</span><i class="fas fa-paper-plane" aria-hidden="true"></i></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="greetings">
+            <div class="greetings-content">
+                <span class="hero-kicker">Portfolio &bull; Mumbai, India</span>
+                <h1>Welcome,</h1>
+                <h2>I'm <span class="gold-accent">Shwet Salvi</span></h2>
+
+                <div class="typing-wrapper">
+                    I am into <span id="element"></span>
+                </div>
+
+                <p>I build elegant, functional, and user-centric web experiences.</p>
+
+                <div class="hero-actions">
+                    <a href="#about-me" class="btn">About Me</a>
+                    <a href="myresume.pdf" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-file-pdf" aria-hidden="true"></i> View Resume
+                    </a>
+                </div>
+
+                <div class="social-links" aria-label="Social links">
+                    <a
+                        href="https://www.linkedin.com/in/shwet-salvi-51269b32a"
+                        class="social-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="LinkedIn"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a
+                        href="mailto:shwetsalvi07@gmail.com"
+                        class="social-link"
+                        title="Email"
+                        aria-label="Email"
+                    >
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                    <a
+                        href="https://github.com/shwetsalvi07-ops/shwetsalvi.github.io"
+                        class="social-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="GitHub"
+                        aria-label="GitHub"
+                    >
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-portrait-frame">
+                <img src="ShwetSalviProfilePicture.png" alt="Shwet Salvi" class="profile-placeholder">
+            </div>
+        </section>
+
+        <section id="about-me">
+            <h2>About Me</h2>
+            <img src="myprofile.png" alt="Shwet Salvi portrait" class="about-img">
+            <p><strong>Description:</strong> Passionate developer dedicated to creating seamless layouts. Always experimenting with clean layouts and interactive components.</p>
+            <p><strong>Email:</strong> shwetsalvi07@gmail.com</p>
+            <p><strong>Address:</strong> Mumbai, India</p>
+            <br>
+            <a href="myresume.pdf" class="btn" target="_blank" rel="noopener noreferrer">
+                <i class="fas fa-file-pdf" aria-hidden="true"></i> View Resume
+            </a>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <i class="fab fa-html5" style="color: #e34c26;" aria-hidden="true"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt" style="color: #38bdf8;" aria-hidden="true"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-js" style="color: #f7df1e;" aria-hidden="true"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt" style="color: #d4af37;" aria-hidden="true"></i>
+                    <h3>Responsive Design</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-git-alt" style="color: #f05032;" aria-hidden="true"></i>
+                    <h3>Git &amp; GitHub</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database" style="color: #60a5fa;" aria-hidden="true"></i>
+                    <h3>MySQL</h3>
+                </div>
+                <div class="skill-card">
+                    <i class="fab fa-wordpress" style="color: #93c5fd;" aria-hidden="true"></i>
+                    <h3>WordPress</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p class="section-subtitle">(Hover or tap items to see details)</p>
+
+            <div class="edu-container">
+                <div class="edu-item" tabindex="0" role="button" aria-expanded="false">
+                    <h3>High School Name</h3>
+                    <div class="hover-detail">Graduated with <strong>77%</strong> score.</div>
+                </div>
+
+                <div class="edu-item" tabindex="0" role="button" aria-expanded="false">
+                    <h3>Senior Secondary College Name</h3>
+                    <div class="hover-detail">Completed with <strong>56%</strong> aggregate.</div>
+                </div>
+
+                <div class="edu-item" tabindex="0" role="button" aria-expanded="false">
+                    <h3>Sathaye College</h3>
+                    <p class="edu-sub">Pursuing Bachelor's Degree in Information Technology</p>
+                    <div class="hover-detail">Current CGPA status: 6.7 <strong>Ongoing</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-row" >
+             <div class="project-text">
+                <h3>ASTRA 2026: Festival Website</h3>
+                <p>Official website for ASTRA 2026, the arts, culture and sports festival of Sathaye College. I worked with my team on designing the pages and making the site fully mobile responsive. It has an animated intro and loading screen, and pages for Events, Timeline, Gallery, Brochure, About and Contact. It also has a login.
+                <br>
+                    <button  class="project-button" onclick="window.location.href='https://astra-2026.vercel.app';">View Project</button>
+                </p>
+                </div>
+ <video src="astra Project .mp4" controls autoplay muted loop playsinline></video>
+
+            </div>
+           <div class="project-row" >
+             <div class="project-text">
+                <h3>ZENITH: Hackathon Website</h3>
+                <p>Official website for ZENITH, the Sathaye College Hackathon (Time × Space × Technology), organised by the IT department. As part of the team, I helped design the page sections and make them responsive across devices. The site has a countdown timer, event timeline, rules, judging criteria, prizes, FAQ, core team profiles and a registration form.
+                <br>
+                    <button  class="project-button" onclick="window.location.href='https://zenith-xi-lemon.vercel.app/';">View Project</button>
+                </p>
+             </div> 
+  <video src="zenith project.mp4" controls autoplay muted loop playsinline></video>
+
+         </div>  
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-sec">
+                <h3>Thank You</h3>
+                <p class="footer-copy">Thank you for visiting my portfolio! Let's build something spectacular together.</p>
+            </div>
+            <div class="footer-sec">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#greetings">Home</a></li>
+                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-sec">
+                <h3>Contact Info</h3>
+                <p class="footer-info"><i class="fas fa-phone" aria-hidden="true"></i> Tel: +91 8850195816</p>
+                <p class="footer-info"><i class="fas fa-envelope" aria-hidden="true"></i> Mail: shwetsalvi07@gmail.com</p>
+                <p class="footer-info"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Address: Mumbai, India</p>
+                <div class="social-links footer-socials" aria-label="Footer social links">
+                    <a
+                        href="https://www.linkedin.com/in/shwet-salvi-51269b32a"
+                        class="social-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="LinkedIn"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a
+                        href="mailto:shwetsalvi07@gmail.com"
+                        class="social-link"
+                        title="Email"
+                        aria-label="Email"
+                    >
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                    <a
+                        href="https://github.com/shwetsalvi07-ops/shwetsalvi.github.io"
+                        class="social-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        title="GitHub"
+                        aria-label="GitHub"
+                    >
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Shwet Salvi. All Rights Reserved.
+        </div>
+    </footer>
+
+    <a href="#greetings" class="scroll-top" id="scrollTopBtn" title="Go to Home" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </a>
+
+    <script src="node_modules/gsap/dist/gsap.min.js"></script>
+    <script>
+        if (typeof window.gsap === "undefined") {
+            document.write('<script src="https://unpkg.com/gsap@3.15.1/dist/gsap.min.js"><\/script>');
+        }
+    </script>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
